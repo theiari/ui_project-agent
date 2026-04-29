@@ -1,0 +1,849 @@
+{
+  "version": "3.0.0",
+  "type": "AgentDiagram",
+  "size": {
+    "width": 1980,
+    "height": 640
+  },
+  "interactive": {
+    "elements": {},
+    "relationships": {}
+  },
+  "elements": {
+    "874261d0-63a9-4009-9055-7950e29b82a0": {
+      "id": "874261d0-63a9-4009-9055-7950e29b82a0",
+      "name": "I want muscles",
+      "type": "AgentIntentBody",
+      "owner": "fd65c0a2-6edd-4ec3-add4-8b8dbccfb317",
+      "bounds": {
+        "x": -550,
+        "y": -300,
+        "width": 160,
+        "height": 30
+      }
+    },
+    "fd65c0a2-6edd-4ec3-add4-8b8dbccfb317": {
+      "id": "fd65c0a2-6edd-4ec3-add4-8b8dbccfb317",
+      "name": "Muscles_intent",
+      "type": "AgentIntent",
+      "owner": null,
+      "bounds": {
+        "x": -550,
+        "y": -300,
+        "width": 160,
+        "height": 100
+      },
+      "bodies": [
+        "874261d0-63a9-4009-9055-7950e29b82a0"
+      ],
+      "intent_description": "Question about how to become muscular and which exercises to perform."
+    },
+    "09099684-164a-4203-afd8-eda74fe08b82": {
+      "id": "09099684-164a-4203-afd8-eda74fe08b82",
+      "name": "Which food to eat?",
+      "type": "AgentIntentBody",
+      "owner": "e139119b-a4e2-4a79-b7ac-45b7781c5d24",
+      "bounds": {
+        "x": -250,
+        "y": -300,
+        "width": 160,
+        "height": 30
+      }
+    },
+    "e139119b-a4e2-4a79-b7ac-45b7781c5d24": {
+      "id": "e139119b-a4e2-4a79-b7ac-45b7781c5d24",
+      "name": "Nutrition_intent",
+      "type": "AgentIntent",
+      "owner": null,
+      "bounds": {
+        "x": -250,
+        "y": -300,
+        "width": 160,
+        "height": 100
+      },
+      "bodies": [
+        "09099684-164a-4203-afd8-eda74fe08b82"
+      ],
+      "intent_description": "Question about nutrition in gym."
+    },
+    "4914aab5-e450-4da4-aa34-45c48672f49d": {
+      "id": "4914aab5-e450-4da4-aa34-45c48672f49d",
+      "name": "Other",
+      "type": "AgentIntent",
+      "owner": null,
+      "bounds": {
+        "x": 50,
+        "y": -300,
+        "width": 160,
+        "height": 100
+      },
+      "bodies": [],
+      "intent_description": "Any question that does not fit in \"Muscles\" or \"Nutrition\""
+    },
+    "21d03004-610f-44a8-9a7d-a112f47ed53c": {
+      "id": "21d03004-610f-44a8-9a7d-a112f47ed53c",
+      "name": "",
+      "type": "StateInitialNode",
+      "owner": null,
+      "bounds": {
+        "x": -580,
+        "y": -60,
+        "width": 45,
+        "height": 45
+      }
+    },
+    "f13bd263-eb0f-4cf1-9081-4849a58031aa": {
+      "id": "f13bd263-eb0f-4cf1-9081-4849a58031aa",
+      "name": "Initial",
+      "type": "AgentState",
+      "owner": null,
+      "bounds": {
+        "x": -280,
+        "y": -80,
+        "width": 160,
+        "height": 100
+      },
+      "bodies": [
+        "d23226b8-10c7-4312-a68b-e2c8f37510a7"
+      ],
+      "fallbackBodies": []
+    },
+    "f9b3b1e9-c971-4c12-9e83-bb10897bce52": {
+      "id": "f9b3b1e9-c971-4c12-9e83-bb10897bce52",
+      "name": "Idle",
+      "type": "AgentState",
+      "owner": null,
+      "bounds": {
+        "x": 210,
+        "y": -80,
+        "width": 160,
+        "height": 100
+      },
+      "bodies": [
+        "ab7af302-3e27-482f-9598-f975b2723526"
+      ],
+      "fallbackBodies": [
+        "b32a7478-19d8-4d01-9f8f-a0659978fbd3"
+      ]
+    },
+    "8145d3cf-9799-492d-9b1e-2a4a929053a9": {
+      "id": "8145d3cf-9799-492d-9b1e-2a4a929053a9",
+      "name": "TrainingPlan",
+      "type": "AgentState",
+      "owner": null,
+      "bounds": {
+        "x": -280,
+        "y": 140,
+        "width": 160,
+        "height": 100
+      },
+      "bodies": [
+        "53b47f69-6eef-41a1-8c54-672efb2c4568",
+        "58d35b87-e6dc-4112-b1a7-cf737ede31c5",
+        "1479eef9-0995-4970-9fec-8ccde2eee99b"
+      ],
+      "fallbackBodies": []
+    },
+    "ca34b903-7b56-49e6-ae8d-1f5c48c2e0f9": {
+      "id": "ca34b903-7b56-49e6-ae8d-1f5c48c2e0f9",
+      "name": "Nutrition",
+      "type": "AgentState",
+      "owner": null,
+      "bounds": {
+        "x": 210,
+        "y": 140,
+        "width": 160,
+        "height": 100
+      },
+      "bodies": [
+        "3c3ef729-25f4-43f8-b87b-f78edebaa397",
+        "5f028460-296f-44be-b0da-e239d47846fe",
+        "6c216002-db4b-4424-840f-e2cc3f1aa4ef",
+        "4eee1865-87ee-46b1-b172-b26161348c0b",
+        "986cb334-e551-4154-88a6-ec7bf9d5b6da"
+      ],
+      "fallbackBodies": []
+    },
+    "9878be19-e393-4276-bf33-0730ee96d899": {
+      "id": "9878be19-e393-4276-bf33-0730ee96d899",
+      "name": "OtherQuestions",
+      "type": "AgentState",
+      "owner": null,
+      "bounds": {
+        "x": -280,
+        "y": 360,
+        "width": 160,
+        "height": 100
+      },
+      "bodies": [
+        "111b34ed-65c3-4034-9f14-c500f8d73345"
+      ],
+      "fallbackBodies": []
+    },
+    "d23226b8-10c7-4312-a68b-e2c8f37510a7": {
+      "id": "d23226b8-10c7-4312-a68b-e2c8f37510a7",
+      "name": "Hello, I am your fitness assistant.",
+      "type": "AgentStateBody",
+      "owner": "f13bd263-eb0f-4cf1-9081-4849a58031aa",
+      "bounds": {
+        "x": -280,
+        "y": -80,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "text"
+    },
+    "ab7af302-3e27-482f-9598-f975b2723526": {
+      "id": "ab7af302-3e27-482f-9598-f975b2723526",
+      "name": "I can answer questions about workouts, food, and rest.",
+      "type": "AgentStateBody",
+      "owner": "f9b3b1e9-c971-4c12-9e83-bb10897bce52",
+      "bounds": {
+        "x": 210,
+        "y": -80,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "text"
+    },
+    "b32a7478-19d8-4d01-9f8f-a0659978fbd3": {
+      "id": "b32a7478-19d8-4d01-9f8f-a0659978fbd3",
+      "name": "I only talk about gym training and fitness.",
+      "type": "AgentStateFallbackBody",
+      "owner": "f9b3b1e9-c971-4c12-9e83-bb10897bce52",
+      "bounds": {
+        "x": 210,
+        "y": -80,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "text"
+    },
+    "53b47f69-6eef-41a1-8c54-672efb2c4568": {
+      "id": "53b47f69-6eef-41a1-8c54-672efb2c4568",
+      "name": "Focus on big lifts to build muscle: squats, deadlifts, bench press, overhead press, and rows.",
+      "type": "AgentStateBody",
+      "owner": "8145d3cf-9799-492d-9b1e-2a4a929053a9",
+      "bounds": {
+        "x": -280,
+        "y": 140,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "text"
+    },
+    "58d35b87-e6dc-4112-b1a7-cf737ede31c5": {
+      "id": "58d35b87-e6dc-4112-b1a7-cf737ede31c5",
+      "name": "Train 3\u20135 times per week. Add a little weight over time. Eat enough protein and calories to grow.",
+      "type": "AgentStateBody",
+      "owner": "8145d3cf-9799-492d-9b1e-2a4a929053a9",
+      "bounds": {
+        "x": -280,
+        "y": 140,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "text"
+    },
+    "1479eef9-0995-4970-9fec-8ccde2eee99b": {
+      "id": "1479eef9-0995-4970-9fec-8ccde2eee99b",
+      "name": "Sleep well and stay consistent. Muscle grows slowly with steady work.",
+      "type": "AgentStateBody",
+      "owner": "8145d3cf-9799-492d-9b1e-2a4a929053a9",
+      "bounds": {
+        "x": -280,
+        "y": 140,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "text"
+    },
+    "3c3ef729-25f4-43f8-b87b-f78edebaa397": {
+      "id": "3c3ef729-25f4-43f8-b87b-f78edebaa397",
+      "name": "Basic nutrition: eat mostly whole foods\u2014lean protein, vegetables, fruit, whole grains, and healthy fats. Aim for about 1.6\u20132.2 grams of protein per kilogram of body weight each day.",
+      "type": "AgentStateBody",
+      "owner": "ca34b903-7b56-49e6-ae8d-1f5c48c2e0f9",
+      "bounds": {
+        "x": 210,
+        "y": 140,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "text"
+    },
+    "5f028460-296f-44be-b0da-e239d47846fe": {
+      "id": "5f028460-296f-44be-b0da-e239d47846fe",
+      "name": "Match your calories to your goal: eat a little more to gain muscle, eat less to lose fat, or eat the same to keep your weight.",
+      "type": "AgentStateBody",
+      "owner": "ca34b903-7b56-49e6-ae8d-1f5c48c2e0f9",
+      "bounds": {
+        "x": 210,
+        "y": 140,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "text"
+    },
+    "6c216002-db4b-4424-840f-e2cc3f1aa4ef": {
+      "id": "6c216002-db4b-4424-840f-e2cc3f1aa4ef",
+      "name": "Carbs give you energy to train. Fats help your hormones work well.",
+      "type": "AgentStateBody",
+      "owner": "ca34b903-7b56-49e6-ae8d-1f5c48c2e0f9",
+      "bounds": {
+        "x": 210,
+        "y": 140,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "text"
+    },
+    "4eee1865-87ee-46b1-b172-b26161348c0b": {
+      "id": "4eee1865-87ee-46b1-b172-b26161348c0b",
+      "name": "Drink enough water. Limit highly processed foods and alcohol.",
+      "type": "AgentStateBody",
+      "owner": "ca34b903-7b56-49e6-ae8d-1f5c48c2e0f9",
+      "bounds": {
+        "x": 210,
+        "y": 140,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "text"
+    },
+    "986cb334-e551-4154-88a6-ec7bf9d5b6da": {
+      "id": "986cb334-e551-4154-88a6-ec7bf9d5b6da",
+      "name": "Be consistent. Good results come from daily habits, not perfection.",
+      "type": "AgentStateBody",
+      "owner": "ca34b903-7b56-49e6-ae8d-1f5c48c2e0f9",
+      "bounds": {
+        "x": 210,
+        "y": 140,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "text"
+    },
+    "111b34ed-65c3-4034-9f14-c500f8d73345": {
+      "id": "111b34ed-65c3-4034-9f14-c500f8d73345",
+      "name": "AI response \ud83e\ude84",
+      "type": "AgentStateBody",
+      "owner": "9878be19-e393-4276-bf33-0730ee96d899",
+      "bounds": {
+        "x": -280,
+        "y": 360,
+        "width": 159,
+        "height": 30
+      },
+      "replyType": "llm"
+    }
+  },
+  "relationships": {
+    "49a63d60-bb56-4fd6-a48e-ca95cc675a01": {
+      "id": "49a63d60-bb56-4fd6-a48e-ca95cc675a01",
+      "name": "",
+      "type": "AgentStateTransitionInit",
+      "owner": null,
+      "source": {
+        "direction": "Right",
+        "element": "21d03004-610f-44a8-9a7d-a112f47ed53c",
+        "bounds": {
+          "x": -535,
+          "y": -37.5,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "target": {
+        "direction": "Left",
+        "element": "f13bd263-eb0f-4cf1-9081-4849a58031aa",
+        "bounds": {
+          "x": -280,
+          "y": -45,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "bounds": {
+        "x": -535,
+        "y": -37.5,
+        "width": 255,
+        "height": 1
+      },
+      "path": [
+        {
+          "x": -535,
+          "y": -37.5
+        },
+        {
+          "x": -280,
+          "y": -37.5
+        }
+      ],
+      "isManuallyLayouted": false
+    },
+    "bb3b1583-b74e-4bc5-9e72-91d67e7ac99c": {
+      "id": "bb3b1583-b74e-4bc5-9e72-91d67e7ac99c",
+      "name": "",
+      "type": "AgentStateTransition",
+      "owner": null,
+      "bounds": {
+        "x": -130,
+        "y": -40.0,
+        "width": 350,
+        "height": 20.0
+      },
+      "path": [
+        {
+          "x": -120,
+          "y": -30.0
+        },
+        {
+          "x": 45.0,
+          "y": -30.0
+        },
+        {
+          "x": 45.0,
+          "y": -30.0
+        },
+        {
+          "x": 210,
+          "y": -30.0
+        }
+      ],
+      "source": {
+        "direction": "Right",
+        "element": "f13bd263-eb0f-4cf1-9081-4849a58031aa",
+        "bounds": {
+          "x": -120,
+          "y": -30.0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "target": {
+        "direction": "Left",
+        "element": "f9b3b1e9-c971-4c12-9e83-bb10897bce52",
+        "bounds": {
+          "x": 210,
+          "y": -30.0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "isManuallyLayouted": false,
+      "transitionType": "predefined",
+      "predefined": {
+        "predefinedType": "auto",
+        "conditionValue": ""
+      },
+      "custom": {
+        "event": "None",
+        "condition": []
+      }
+    },
+    "10cf44ca-5a1b-44ee-87e6-bde6cbfb9074": {
+      "id": "10cf44ca-5a1b-44ee-87e6-bde6cbfb9074",
+      "name": "",
+      "type": "AgentStateTransition",
+      "owner": null,
+      "bounds": {
+        "x": -130,
+        "y": -40.0,
+        "width": 350,
+        "height": 240.0
+      },
+      "path": [
+        {
+          "x": 210,
+          "y": -30.0
+        },
+        {
+          "x": 45.0,
+          "y": -30.0
+        },
+        {
+          "x": 45.0,
+          "y": 190.0
+        },
+        {
+          "x": -120,
+          "y": 190.0
+        }
+      ],
+      "source": {
+        "direction": "Left",
+        "element": "f9b3b1e9-c971-4c12-9e83-bb10897bce52",
+        "bounds": {
+          "x": 210,
+          "y": -30.0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "target": {
+        "direction": "Right",
+        "element": "8145d3cf-9799-492d-9b1e-2a4a929053a9",
+        "bounds": {
+          "x": -120,
+          "y": 190.0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "isManuallyLayouted": false,
+      "transitionType": "predefined",
+      "predefined": {
+        "predefinedType": "when_intent_matched",
+        "intentName": "Muscles_intent"
+      },
+      "custom": {
+        "event": "None",
+        "condition": []
+      }
+    },
+    "a4bc2da1-ca8d-43a9-8a7f-fb82d61395c9": {
+      "id": "a4bc2da1-ca8d-43a9-8a7f-fb82d61395c9",
+      "name": "",
+      "type": "AgentStateTransition",
+      "owner": null,
+      "bounds": {
+        "x": -130,
+        "y": -40.0,
+        "width": 350,
+        "height": 460.0
+      },
+      "path": [
+        {
+          "x": 210,
+          "y": -30.0
+        },
+        {
+          "x": 45.0,
+          "y": -30.0
+        },
+        {
+          "x": 45.0,
+          "y": 410.0
+        },
+        {
+          "x": -120,
+          "y": 410.0
+        }
+      ],
+      "source": {
+        "direction": "Left",
+        "element": "f9b3b1e9-c971-4c12-9e83-bb10897bce52",
+        "bounds": {
+          "x": 210,
+          "y": -30.0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "target": {
+        "direction": "Right",
+        "element": "9878be19-e393-4276-bf33-0730ee96d899",
+        "bounds": {
+          "x": -120,
+          "y": 410.0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "isManuallyLayouted": false,
+      "transitionType": "predefined",
+      "predefined": {
+        "predefinedType": "when_intent_matched",
+        "intentName": "Other"
+      },
+      "custom": {
+        "event": "None",
+        "condition": []
+      }
+    },
+    "3c5d211e-ff6b-4d29-aef6-cd09581fa49a": {
+      "id": "3c5d211e-ff6b-4d29-aef6-cd09581fa49a",
+      "name": "",
+      "type": "AgentStateTransition",
+      "owner": null,
+      "bounds": {
+        "x": 280.0,
+        "y": 10,
+        "width": 20.0,
+        "height": 140
+      },
+      "path": [
+        {
+          "x": 290.0,
+          "y": 20
+        },
+        {
+          "x": 290.0,
+          "y": 80.0
+        },
+        {
+          "x": 290.0,
+          "y": 80.0
+        },
+        {
+          "x": 290.0,
+          "y": 140
+        }
+      ],
+      "source": {
+        "direction": "Down",
+        "element": "f9b3b1e9-c971-4c12-9e83-bb10897bce52",
+        "bounds": {
+          "x": 290.0,
+          "y": 20,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "target": {
+        "direction": "Up",
+        "element": "ca34b903-7b56-49e6-ae8d-1f5c48c2e0f9",
+        "bounds": {
+          "x": 290.0,
+          "y": 140,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "isManuallyLayouted": false,
+      "transitionType": "predefined",
+      "predefined": {
+        "predefinedType": "when_intent_matched",
+        "intentName": "Nutrition_intent"
+      },
+      "custom": {
+        "event": "None",
+        "condition": []
+      }
+    },
+    "ba6a299f-9c27-4f7e-b41f-b80d6f7a1c0e": {
+      "id": "ba6a299f-9c27-4f7e-b41f-b80d6f7a1c0e",
+      "name": "",
+      "type": "AgentStateTransition",
+      "owner": null,
+      "bounds": {
+        "x": -130,
+        "y": -40.0,
+        "width": 350,
+        "height": 240.0
+      },
+      "path": [
+        {
+          "x": -120,
+          "y": 190.0
+        },
+        {
+          "x": 45.0,
+          "y": 190.0
+        },
+        {
+          "x": 45.0,
+          "y": -30.0
+        },
+        {
+          "x": 210,
+          "y": -30.0
+        }
+      ],
+      "source": {
+        "direction": "Right",
+        "element": "8145d3cf-9799-492d-9b1e-2a4a929053a9",
+        "bounds": {
+          "x": -120,
+          "y": 190.0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "target": {
+        "direction": "Left",
+        "element": "f9b3b1e9-c971-4c12-9e83-bb10897bce52",
+        "bounds": {
+          "x": 210,
+          "y": -30.0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "isManuallyLayouted": false,
+      "transitionType": "predefined",
+      "predefined": {
+        "predefinedType": "auto",
+        "conditionValue": ""
+      },
+      "custom": {
+        "event": "None",
+        "condition": []
+      }
+    },
+    "50e07b9e-ec83-4b51-be66-b37c7e3dfc81": {
+      "id": "50e07b9e-ec83-4b51-be66-b37c7e3dfc81",
+      "name": "",
+      "type": "AgentStateTransition",
+      "owner": null,
+      "bounds": {
+        "x": 280.0,
+        "y": 10,
+        "width": 20.0,
+        "height": 140
+      },
+      "path": [
+        {
+          "x": 290.0,
+          "y": 140
+        },
+        {
+          "x": 290.0,
+          "y": 80.0
+        },
+        {
+          "x": 290.0,
+          "y": 80.0
+        },
+        {
+          "x": 290.0,
+          "y": 20
+        }
+      ],
+      "source": {
+        "direction": "Up",
+        "element": "ca34b903-7b56-49e6-ae8d-1f5c48c2e0f9",
+        "bounds": {
+          "x": 290.0,
+          "y": 140,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "target": {
+        "direction": "Down",
+        "element": "f9b3b1e9-c971-4c12-9e83-bb10897bce52",
+        "bounds": {
+          "x": 290.0,
+          "y": 20,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "isManuallyLayouted": false,
+      "transitionType": "predefined",
+      "predefined": {
+        "predefinedType": "auto",
+        "conditionValue": ""
+      },
+      "custom": {
+        "event": "None",
+        "condition": []
+      }
+    },
+    "cece804b-4177-4d1d-9c6e-aad4351232ea": {
+      "id": "cece804b-4177-4d1d-9c6e-aad4351232ea",
+      "name": "",
+      "type": "AgentStateTransition",
+      "owner": null,
+      "bounds": {
+        "x": -130,
+        "y": -40.0,
+        "width": 350,
+        "height": 460.0
+      },
+      "path": [
+        {
+          "x": -120,
+          "y": 410.0
+        },
+        {
+          "x": 45.0,
+          "y": 410.0
+        },
+        {
+          "x": 45.0,
+          "y": -30.0
+        },
+        {
+          "x": 210,
+          "y": -30.0
+        }
+      ],
+      "source": {
+        "direction": "Right",
+        "element": "9878be19-e393-4276-bf33-0730ee96d899",
+        "bounds": {
+          "x": -120,
+          "y": 410.0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "target": {
+        "direction": "Left",
+        "element": "f9b3b1e9-c971-4c12-9e83-bb10897bce52",
+        "bounds": {
+          "x": 210,
+          "y": -30.0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "isManuallyLayouted": false,
+      "transitionType": "predefined",
+      "predefined": {
+        "predefinedType": "auto",
+        "conditionValue": ""
+      },
+      "custom": {
+        "event": "None",
+        "condition": []
+      }
+    },
+    "8f37cff1-0f61-4424-a4ed-339e60566b95": {
+      "id": "8f37cff1-0f61-4424-a4ed-339e60566b95",
+      "name": "",
+      "type": "AgentStateTransitionInit",
+      "owner": null,
+      "source": {
+        "direction": "Right",
+        "element": "21d03004-610f-44a8-9a7d-a112f47ed53c",
+        "bounds": {
+          "x": -535,
+          "y": -37.5,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "target": {
+        "direction": "Left",
+        "element": "f13bd263-eb0f-4cf1-9081-4849a58031aa",
+        "bounds": {
+          "x": -280,
+          "y": -45,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "bounds": {
+        "x": -535,
+        "y": -37.5,
+        "width": 255,
+        "height": 1
+      },
+      "path": [
+        {
+          "x": -535,
+          "y": -37.5
+        },
+        {
+          "x": -280,
+          "y": -37.5
+        }
+      ],
+      "isManuallyLayouted": false
+    }
+  },
+  "assessments": {}
+}
